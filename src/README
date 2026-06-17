@@ -1,0 +1,21 @@
+Objective
+A simple Java File I/O project for managing student records.
+Features
+Add Student
+Display Students
+Generate GPA Report
+Save Records to File
+Display File Information
+Exception Handling
+Files
+Main.java
+Student.java
+StudentManager.java
+FileManager.java
+Technologies Used
+OOP
+ArrayList
+File Class
+PrintWriter
+FileWriter
+Exception Handling
